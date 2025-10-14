@@ -1,36 +1,32 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Challenge Problem
 
-## Getting Started
+Information about a real estate property is often scattered, inconsistent, or incomplete, making it hard for buyers to see the comprehensive picture before purchasing a home. We want a feature that turns this landscape into a clear, reliable brief so people can make confident property decisions. Your task is to design and implement this feature end-to-end
 
-First, run the development server:
+## Approach
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+The core idea is to move beyond simply listing data points. Instead, you'll synthesize and score the data, providing a single, easily digestible metric of data health and completeness.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Feature Name: The Property Synthesis Score
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+This score wouldn't be about the quality of the home (e.g., condition, price), but the quality and clarity of the information available about the home.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### The Goal:
 
-## Learn More
+To answer the buyer's unspoken question: "Do I have a complete, reliable picture of this property, or am I missing something critical?"
 
-To learn more about Next.js, take a look at the following resources:
+### The Data:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+You'll need to source data from various public sources, including:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Official records (Property tax records, GIS, etc.)
+- Listing Data (MLS, Zillow, Redfin, etc.)
+- Environmental/Local Data (school districts, crime rates, etc.)
 
-## Deploy on Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## This MVP:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+It's small, we only have 2h. We're comparing three things, the data from mls, the data from zillow and the data from the taxing records.
+
+### This case: 
+
+We'll have a imaginary situation where the indvidual owner remodeled the property, obviously we won't see it ont he MLS since those are only updated by professional retailor. But we'll see it on zillow and the taxing records.
