@@ -1,32 +1,25 @@
-# Challenge Problem
+# HomeKey - Property Dashboard
 
-Information about a real estate property is often scattered, inconsistent, or incomplete, making it hard for buyers to see the comprehensive picture before purchasing a home. We want a feature that turns this landscape into a clear, reliable brief so people can make confident property decisions. Your task is to design and implement this feature end-to-end
+todo
 
-## Approach
+## Project Structure
 
-The core idea is to move beyond simply listing data points. Instead, you'll synthesize and score the data, providing a single, easily digestible metric of data health and completeness.
-
-Feature Name: The Property Synthesis Score
-
-This score wouldn't be about the quality of the home (e.g., condition, price), but the quality and clarity of the information available about the home.
-
-### The Goal:
-
-To answer the buyer's unspoken question: "Do I have a complete, reliable picture of this property, or am I missing something critical?"
-
-### The Data:
-
-You'll need to source data from various public sources, including:
-
-- Official records (Property tax records, GIS, etc.)
-- Listing Data (MLS, Zillow, Redfin, etc.)
-- Environmental/Local Data (school districts, crime rates, etc.)
-
-
-## This MVP:
-
-It's small, we only have 2h. We're comparing three things, the data from mls, the data from zillow and the data from the taxing records.
-
-### This case: 
-
-We'll have a imaginary situation where the indvidual owner remodeled the property, obviously we won't see it ont he MLS since those are only updated by professional retailor. But we'll see it on zillow and the taxing records.
+```
+app/
+├── components/           # React components
+│   ├── PropertyDashboard.tsx    # Main dashboard component
+│   ├── PropertyHeader.tsx       # Property header with images
+│   ├── PropertyStats.tsx        # Statistics comparison grid
+│   ├── PropertyDetails.tsx      # Detailed property information
+│   ├── StatCard.tsx            # Individual stat cards with tooltips
+│   ├── AIAgentPanel.tsx        # AI assistant side panel
+│   └── PlaceholderImage.tsx    # Image placeholder component
+├── data/
+│   └── mockData.ts             # Mock property data and utilities
+├── api/
+│   └── ai-agent/
+│       └── route.ts            # Gemini AI API integration
+├── globals.css                 # Global styles and animations
+├── layout.tsx                  # Root layout
+└── page.tsx                    # Main page
+```
